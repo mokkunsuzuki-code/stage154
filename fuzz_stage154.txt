@@ -1,0 +1,13 @@
+=== Stage154 Fuzz Tester ===
+
+[FRAME] fuzz done
+  parsed_ok=0
+  none=24
+  exceptions=1976
+
+[AEAD] fuzz done impl=protocol.session.Session
+  rejected(as expected)=2000
+  ok(decrypt succeeded)=0
+  unexpected_success(pt matched)=0
+
+=== DONE ===

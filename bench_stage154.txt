@@ -1,0 +1,12 @@
+=== Stage154 Bench Runner ===
+python: running
+
+[AEAD] impl=protocol.session.Session
+  Session.aead_encrypt (prefix_nonce): ops=20000 time=0.0484s ops/s=413,590 MB/s=403.90
+  Session.aead_decrypt (checked): ops=20000 time=0.0484s ops/s=412,818 MB/s=403.14
+
+[FRAME]
+  MessageFrame.to_bytes: ops=50000 time=0.0169s ops/s=2,958,879 MB/s=722.38
+  MessageFrame.read_from: ops=250 time=0.0309s ops/s=8,078 MB/s=1.97
+
+=== DONE ===
